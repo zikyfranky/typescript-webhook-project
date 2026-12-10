@@ -1,4 +1,3 @@
-import { createHash } from "node:crypto";
 import type { Payment } from "./payment.ts";
 import type { Anomaly } from "./anomaly.ts";
 
